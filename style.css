@@ -1,0 +1,436 @@
+body { 
+	background: #2f1111 url(images/page_bg.png) 0 0 repeat-x scroll;
+	margin:0px;
+ }
+ .title-black {
+	font-family: verdana, geneva;
+	font-size: 18px;
+	font-style: normal;
+	line-height: 45px;
+	font-weight: bold;
+	font-variant: normal;
+	text-transform: none;
+	color: #000000;
+	text-decoration: none;
+	text-align:left;
+} 
+.title-white {
+	font-family: verdana, geneva;
+	font-size: 18px;
+	font-style: normal;
+	line-height: 45px;
+	font-weight: bold;
+	font-variant: normal;
+	text-transform: none;
+	color: #FFFFFF;
+	text-decoration: none;
+	text-align:left;
+} 
+.title {
+	font-family: verdana, geneva;
+	font-size: 18px;
+	font-style: normal;
+	line-height: 45px;
+	font-weight: bold;
+	font-variant: normal;
+	text-transform: none;
+	color: #000000;
+	text-decoration: none;
+}
+.title span {
+	font-family: verdana, geneva;
+	font-size: 18px;
+	font-style: normal;
+	line-height: normal;
+	font-weight: bold;
+	font-variant: normal;
+	text-transform: none;
+	color: #000000;
+	text-decoration: none;
+}.title-left {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 16px;
+	font-style: normal;
+	line-height: normal;
+	font-weight: normal;
+	font-variant: normal;
+	text-transform: none;
+	color: #FFFFFF;
+	text-decoration: none;
+}
+.text {
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	font-style: normal;
+	line-height: 20px;
+	font-weight: normal;
+	font-variant: normal;
+	text-transform: none;
+	color: #000000;
+	text-decoration: none;
+	text-align: justify;
+}
+.text1 {
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 15px;
+	font-style: normal;
+	line-height: 20px;
+	font-weight: normal;
+	font-variant: normal;
+	text-transform: none;
+	color: #000000;
+	text-decoration: none;
+	text-align: justify;
+}
+.text-white {
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	font-style: normal;
+	line-height: 20px;
+	font-weight: normal;
+	font-variant: normal;
+	text-transform: none;
+	color: #999999;
+	text-decoration: none;
+	text-align: justify;
+}
+.text-ore {
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	font-style: normal;
+	line-height: 20px;
+	font-weight: normal;
+	font-variant: normal;
+	text-transform: none;
+	color: #FF6600;
+	text-decoration: none;
+	text-align: justify;
+}
+.text-footer {
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 10px;
+	font-style: normal;
+	line-height: 20px;
+	font-weight: normal;
+	font-variant: normal;
+	text-transform: none;
+	color: #5b573d;
+	text-decoration: none;
+}
+
+.bottom-text {
+	background:url(images/dot.png) no-repeat left;
+	padding-left:10px;
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 11px;
+	font-style: normal;
+	line-height: 25px;
+	font-weight: normal;
+	font-variant: normal;
+	text-transform: none;
+	color: #000000;
+	text-decoration: none;
+	text-align: justify;
+  
+	
+}
+ 
+#slider-wrapper {
+    width:949px;
+    height:290px;
+    margin:0 auto;
+}
+
+#slider {
+	position:relative;
+    width:949px;
+    height:290px;
+	background: url(images/loading.gif) no-repeat 50% 50%;
+}
+#slider img {
+	position:absolute;
+	top:0px;
+	left:0px;
+	display:none;
+}
+#slider a {
+	border:0;
+	display:block;
+}
+
+.nivo-controlNav {
+	position:absolute;
+	left:25px;
+	bottom:20px;
+}
+.nivo-controlNav a {
+	display:block;
+	width:22px;
+	height:22px;
+	background:url(images/bullets.png) no-repeat;
+	text-indent:-9999px;
+	border:0;
+	margin-right:3px;
+	float:left;
+	
+	
+}
+.nivo-controlNav a.active {
+	background-position:0 -22px;
+}
+
+.nivo-directionNav a {
+	display:block;
+	width:30px;
+	height:30px;
+	background:url(images/arrows.png) no-repeat;
+	text-indent:-9999px;
+	border:0;
+}
+a.nivo-nextNav {
+	background-position:-30px 0;
+	right:15px;
+}
+a.nivo-prevNav {
+	left:15px;
+}
+
+.nivo-caption {
+    text-shadow:none;
+    font-family: Helvetica, Arial, sans-serif;
+}
+.nivo-caption a { 
+    color:#efe9d1;
+    text-decoration:underline;
+}
+
+
+<!--left menu-->
+.glossymenu{
+margin:0;
+padding: 0;
+width: 170px; /*width of menu*/
+height:31px;
+
+}
+
+.glossymenu a.menuitem{
+background: url(images/s5_accordion_bg.png) repeat-x bottom left;
+font: bold 14px "Lucida Grande", "Trebuchet MS", Verdana, Helvetica, sans-serif;
+color: #666666;
+display: block;
+position: relative; /*To help in the anchoring of the ".statusicon" icon image*/
+width: auto;
+padding: 4px 0;
+padding-left: 10px;
+text-decoration: none;
+}
+
+
+.glossymenu a.menuitem:visited, .glossymenu .menuitem:active{
+color:#666666;
+}
+
+.glossymenu a.menuitem .statusicon{ /*CSS for icon image that gets dynamically added to headers*/
+position: absolute;
+top: 5px;
+right: 5px;
+border: none;
+}
+
+.glossymenu a.menuitem:hover{
+background-image: url(images/s5_accordion_bg.png);
+}
+
+.glossymenu div.submenu{ /*DIV that contains each sub menu*/
+background: white;
+}
+
+.glossymenu div.submenu ul{ /*UL of each sub menu*/
+list-style-type: none;
+margin: 0;
+padding: 0;
+}
+
+.glossymenu div.submenu ul li{
+border-bottom: 1px solid #CCCCCC;
+}
+
+.glossymenu div.submenu ul li a{
+display: block;
+font: normal 10px Arial, Helvetica, sans-serif;
+color:#C8001E;
+text-decoration: none;
+padding: 5px 0;
+padding-left: 10px;
+font-weight:bold;
+}
+
+.glossymenu div.submenu ul li a:hover{
+color:black;
+font-weight:bold;
+}
+<!--end-->
+/*menu*/
+
+.ubercolortabs{
+padding: 0;
+width: 100%;
+overflow: hidden;
+background: transparent;
+}
+
+.ubercolortabs ul{
+font: bold 12px Arial, Verdana, sans-serif;
+margin: 0;
+padding: 0;
+list-style: none;
+}
+
+.ubercolortabs li{
+/*display: inline;*/
+margin: 0 2px 0 0;
+padding: 0;
+text-transform: uppercase;
+}
+
+
+.ubercolortabs a{
+float: left;
+color: #000000;
+background: url(images/roundleft.png) no-repeat left top; /*default background color of tabs, left corner image*/
+margin: 0 2px 0 0;
+padding: 0 0 1px 3px;
+text-decoration: none;
+letter-spacing: 1px;
+}
+
+.ubercolortabs a span{
+float: left;
+display: block;
+background: transparent url(images/roundright.png) no-repeat right top; /*right corner image*/
+padding: 10px 13px 10px 8px;
+cursor: pointer;
+}
+
+.ubercolortabs a span{
+float: none;
+}
+
+
+.ubercolortabs a:hover, .ubercolortabs li.selected a{
+background-color: #1b1b1b; /*background color of tabs onMouseover*/
+color: white;
+}
+
+
+ubercolortabs a:hover, .ubercolortabs li.selected a:active{
+background-color: #1b1b1b; /*background color of tabs onMouseover*/
+color: white;
+}
+/*.ubercolortabs , .ubercolortabs li.selected a:visited{
+background-color: #1b1b1b;
+color: white;
+}*/
+
+.ubercolortabs a:hover span{
+background-color: transparent;
+}
+
+
+.ubercolordivider{ /*CSS for horizontal line.*/
+clear: both;
+padding: 0;
+width: 100%;
+height: 5px;
+line-height: 5px;
+background: #804000; /*background color of horizontal line*/
+border-top: 1px solid #fff; /*Remove this to remove border between bar and tabs*/
+}
+
+/*<!--end-->*/
+.protitle {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 18px;
+	font-style: normal;
+	line-height: normal;
+	font-weight: bold;
+	font-variant: normal;
+	text-transform: none;
+	color: #FFFFFF;
+	text-decoration: none;
+	text-align:left;
+	padding-left:10px;
+}
+.protext {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	font-style: normal;
+line-height:23px;
+	font-weight: normal;
+	font-variant: normal;
+	text-transform: none;
+	color:#C8001E;
+	text-decoration: none;
+	text-align:left;
+	padding:5px;
+	text-align:left;
+}
+
+
+.protext:hover
+ { padding:5px;
+ 
+  background-color:#545454;
+   color:#FFFFFF;
+    font-weight:bold;
+	 text-decoration:none;
+	 }
+
+
+
+
+.txtError
+{
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	font-style: normal;
+	line-height: normal;
+	font-weight: bold;
+	font-variant: normal;
+	text-transform: none;
+	color:#464646;
+	text-decoration: none;
+	text-align: justify;
+}
+.textAdminWaterMark
+{
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	font-style: normal;
+	height:21px;
+	font-weight: normal;
+	font-variant: normal;
+	text-transform: none;
+	color:#464646;
+	text-decoration: none;
+	text-align:left;
+	width:210px;
+	vertical-align:middle;
+	border:1px solid #CCCCCC;
+	padding:3px;
+}
+
+.contact
+{
+	font-family: Verdana,Arial, Helvetica, sans-serif;
+	color:#FF9900;
+	text-decoration:none;
+	font-size:14px;
+	font-weight:bold;
+}
+.contact:hover
+{
+	color:#FFB062;
+}
+

@@ -1,0 +1,1752 @@
+Uri: https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit
+File Name: D:\barodaweb\ydci.asia\ydci.asia\translate_a\element.js
+Content Type: text/javascript
+
+Uri: https://www.googletagmanager.com/gtag/js?id=G-NHKZ9FZZTF
+File Name: D:\barodaweb\ydci.asia\ydci.asia\gtag\js
+Content Type: application/javascript
+
+Uri: https://ydci.asia/
+File Name: D:\barodaweb\ydci.asia\ydci.asia\index.htm
+Content Type: text/html
+
+Uri: https://ydci.asia/AboutUs
+File Name: D:\barodaweb\ydci.asia\ydci.asia\AboutUs.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Accolades
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Accolades.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Admin/Images/favicon.ico
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Admin\Images\favicon.ico
+Content Type: image/x-icon
+
+Uri: https://ydci.asia/audio/music1.mp3
+File Name: D:\barodaweb\ydci.asia\ydci.asia\audio\music1.mp3
+Content Type: audio/mpeg
+
+Uri: https://ydci.asia/Captcha.aspx
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Captcha.aspx
+Content Type: image/gif
+
+Uri: https://ydci.asia/ContactUs
+File Name: D:\barodaweb\ydci.asia\ydci.asia\ContactUs.html
+Content Type: text/html
+
+Uri: https://ydci.asia/ddaccordion-menu.js
+File Name: D:\barodaweb\ydci.asia\ydci.asia\ddaccordion-menu.js
+Content Type: application/javascript
+
+Uri: https://ydci.asia/ddaccordion.js
+File Name: D:\barodaweb\ydci.asia\ydci.asia\ddaccordion.js
+Content Type: application/javascript
+
+Uri: https://ydci.asia/Default
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Default.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Enquiry
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Enquiry.html
+Content Type: text/html
+
+Uri: https://ydci.asia/images/arrows.png
+File Name: D:\barodaweb\ydci.asia\ydci.asia\images\arrows.png
+Content Type: image/png
+
+Uri: https://ydci.asia/images/blogger.png
+File Name: D:\barodaweb\ydci.asia\ydci.asia\images\blogger.png
+Content Type: image/png
+
+Uri: https://ydci.asia/images/bnr.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\images\bnr.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/images/bnr1.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\images\bnr1.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/images/bnr2.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\images\bnr2.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/images/bnr3.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\images\bnr3.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/images/bnr4.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\images\bnr4.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/images/bnr5.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\images\bnr5.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/images/c-big.png
+File Name: D:\barodaweb\ydci.asia\ydci.asia\images\c-big.png
+Content Type: image/png
+
+Uri: https://ydci.asia/images/c-small.png
+File Name: D:\barodaweb\ydci.asia\ydci.asia\images\c-small.png
+Content Type: image/png
+
+Uri: https://ydci.asia/images/contact.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\images\contact.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/images/Crisil-900.png
+File Name: D:\barodaweb\ydci.asia\ydci.asia\images\Crisil-900.png
+Content Type: image/png
+
+Uri: https://ydci.asia/images/crisil_142.png
+File Name: D:\barodaweb\ydci.asia\ydci.asia\images\crisil_142.png
+Content Type: image/png
+
+Uri: https://ydci.asia/images/dot.png
+File Name: D:\barodaweb\ydci.asia\ydci.asia\images\dot.png
+Content Type: image/png
+
+Uri: https://ydci.asia/images/facebook.png
+File Name: D:\barodaweb\ydci.asia\ydci.asia\images\facebook.png
+Content Type: image/png
+
+Uri: https://ydci.asia/images/home2.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\images\home2.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/images/inquiry.png
+File Name: D:\barodaweb\ydci.asia\ydci.asia\images\inquiry.png
+Content Type: image/png
+
+Uri: https://ydci.asia/images/isocertificate-442.png
+File Name: D:\barodaweb\ydci.asia\ydci.asia\images\isocertificate-442.png
+Content Type: image/png
+
+Uri: https://ydci.asia/images/isocertificate-86.png
+File Name: D:\barodaweb\ydci.asia\ydci.asia\images\isocertificate-86.png
+Content Type: image/png
+
+Uri: https://ydci.asia/images/left-bottom.png
+File Name: D:\barodaweb\ydci.asia\ydci.asia\images\left-bottom.png
+Content Type: image/png
+
+Uri: https://ydci.asia/images/linkedin.png
+File Name: D:\barodaweb\ydci.asia\ydci.asia\images\linkedin.png
+Content Type: image/png
+
+Uri: https://ydci.asia/images/loading.gif
+File Name: D:\barodaweb\ydci.asia\ydci.asia\images\loading.gif
+Content Type: image/gif
+
+Uri: https://ydci.asia/images/mid-bottom.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\images\mid-bottom.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/images/mid-top.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\images\mid-top.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/images/page_bg.png
+File Name: D:\barodaweb\ydci.asia\ydci.asia\images\page_bg.png
+Content Type: image/png
+
+Uri: https://ydci.asia/images/pdf.png
+File Name: D:\barodaweb\ydci.asia\ydci.asia\images\pdf.png
+Content Type: image/png
+
+Uri: https://ydci.asia/images/pro-mid-bottom.png
+File Name: D:\barodaweb\ydci.asia\ydci.asia\images\pro-mid-bottom.png
+Content Type: image/png
+
+Uri: https://ydci.asia/images/pro-mid-top.png
+File Name: D:\barodaweb\ydci.asia\ydci.asia\images\pro-mid-top.png
+Content Type: image/png
+
+Uri: https://ydci.asia/images/roundleft.png
+File Name: D:\barodaweb\ydci.asia\ydci.asia\images\roundleft.png
+Content Type: image/png
+
+Uri: https://ydci.asia/images/roundright.png
+File Name: D:\barodaweb\ydci.asia\ydci.asia\images\roundright.png
+Content Type: image/png
+
+Uri: https://ydci.asia/images/s5_accordion_bg.png
+File Name: D:\barodaweb\ydci.asia\ydci.asia\images\s5_accordion_bg.png
+Content Type: image/png
+
+Uri: https://ydci.asia/images/stories/about us film.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\images\stories\about us film.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/images/stories/about4yogi.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\images\stories\about4yogi.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/images/stories/aboutdec2.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\images\stories\aboutdec2.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/images/stories/aboutdec3.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\images\stories\aboutdec3.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/images/stories/aboutnew2yogi.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\images\stories\aboutnew2yogi.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/images/stories/atullogo.png
+File Name: D:\barodaweb\ydci.asia\ydci.asia\images\stories\atullogo.png
+Content Type: image/png
+
+Uri: https://ydci.asia/images/stories/md-new-yogichem.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\images\stories\md-new-yogichem.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/images/stories/mddec2.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\images\stories\mddec2.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/images/stories/new1q.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\images\stories\new1q.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/images/stories/new214.png
+File Name: D:\barodaweb\ydci.asia\ydci.asia\images\stories\new214.png
+Content Type: image/png
+
+Uri: https://ydci.asia/images/stories/new2q.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\images\stories\new2q.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/images/stories/new314.png
+File Name: D:\barodaweb\ydci.asia\ydci.asia\images\stories\new314.png
+Content Type: image/png
+
+Uri: https://ydci.asia/images/stories/new315.png
+File Name: D:\barodaweb\ydci.asia\ydci.asia\images\stories\new315.png
+Content Type: image/png
+
+Uri: https://ydci.asia/images/stories/new317.png
+File Name: D:\barodaweb\ydci.asia\ydci.asia\images\stories\new317.png
+Content Type: image/png
+
+Uri: https://ydci.asia/images/stories/new318.png
+File Name: D:\barodaweb\ydci.asia\ydci.asia\images\stories\new318.png
+Content Type: image/png
+
+Uri: https://ydci.asia/images/stories/new4q.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\images\stories\new4q.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/images/stories/old-m-d.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\images\stories\old-m-d.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/images/top.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\images\top.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/images/twitter.png
+File Name: D:\barodaweb\ydci.asia\ydci.asia\images\twitter.png
+Content Type: image/png
+
+Uri: https://ydci.asia/images/yogi-sunita.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\images\yogi-sunita.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/images/yogibglogo.png
+File Name: D:\barodaweb\ydci.asia\ydci.asia\images\yogibglogo.png
+Content Type: image/png
+
+Uri: https://ydci.asia/js/vendor/jquery-1.11.2.min.js
+File Name: D:\barodaweb\ydci.asia\ydci.asia\js\vendor\jquery-1.11.2.min.js
+Content Type: application/javascript
+
+Uri: https://ydci.asia/js/vendor/modernizr-2.8.3.min.js
+File Name: D:\barodaweb\ydci.asia\ydci.asia\js\vendor\modernizr-2.8.3.min.js
+Content Type: application/javascript
+
+Uri: https://ydci.asia/MDDesk
+File Name: D:\barodaweb\ydci.asia\ydci.asia\MDDesk.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Product/5-SulfosalicylicAcid-Dihydrate
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Product\5-SulfosalicylicAcid-Dihydrate.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Product/AmmoniumAcetate
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Product\AmmoniumAcetate.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Product/AmmoniumBromide
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Product\AmmoniumBromide.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Product/AmmoniumChloride-AR
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Product\AmmoniumChloride-AR.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Product/AmmoniumChloride-LR
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Product\AmmoniumChloride-LR.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Product/AmmoniumChlorideTech
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Product\AmmoniumChlorideTech.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Product/AmmoniumMetaVanadate
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Product\AmmoniumMetaVanadate.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Product/AmmoniumMolybdate
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Product\AmmoniumMolybdate.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Product/AmmoniumParaTungstate
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Product\AmmoniumParaTungstate.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Product/AmmoniumPhosphateDiBasic
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Product\AmmoniumPhosphateDiBasic.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Product/AmmoniumPhosphateMonoBasic
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Product\AmmoniumPhosphateMonoBasic.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Product/AmmoniumSulphate
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Product\AmmoniumSulphate.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Product/AntiCakingAgent
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Product\AntiCakingAgent.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Product/AspartameSweetener
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Product\AspartameSweetener.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Product/BariumHydroxideOctahydrate
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Product\BariumHydroxideOctahydrate.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Product/BariumPeroxide
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Product\BariumPeroxide.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Product/BismuthOxide
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Product\BismuthOxide.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Product/BoronTriOxideB2O3
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Product\BoronTriOxideB2O3.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Product/Bronopol
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Product\Bronopol.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Product/CalciumDPantothenate
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Product\CalciumDPantothenate.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Product/CalciumNitrate
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Product\CalciumNitrate.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Product/CarnaubaWax
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Product\CarnaubaWax.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Product/CeriumCericAmmoniumNitrate
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Product\CeriumCericAmmoniumNitrate.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Product/ChromiumAcetate
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Product\ChromiumAcetate.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Product/ChromiumChloride
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Product\ChromiumChloride.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Product/ChromiumNitrate
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Product\ChromiumNitrate.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Product/CobaltAcetate
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Product\CobaltAcetate.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Product/CobaltCarbonate
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Product\CobaltCarbonate.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Product/CobaltChloride
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Product\CobaltChloride.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Product/CobaltNitrate
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Product\CobaltNitrate.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Product/CobaltOxide
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Product\CobaltOxide.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Product/CobaltSulphate
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Product\CobaltSulphate.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Product/CopperAcetate
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Product\CopperAcetate.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Product/CopperBromide
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Product\CopperBromide.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Product/CopperCarbonate-Pharma
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Product\CopperCarbonate-Pharma.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Product/CopperCarbonate-Tech
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Product\CopperCarbonate-Tech.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Product/CopperNitrate
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Product\CopperNitrate.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Product/CopperOxyChloride
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Product\CopperOxyChloride.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Product/CopperSulphate
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Product\CopperSulphate.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Product/CupricChloride-Anhydrous
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Product\CupricChloride-Anhydrous.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Product/CupricChloride-Dihydrate
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Product\CupricChloride-Dihydrate.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Product/CupricOxide
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Product\CupricOxide.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Product/CuprousChloride
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Product\CuprousChloride.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Product/CuprousCyanide
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Product\CuprousCyanide.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Product/CuprousOxideRed
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Product\CuprousOxideRed.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Product/DIAmmoniumPhosphate
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Product\DIAmmoniumPhosphate.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Product/DISodiumOctaborateTetrahydrate
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Product\DISodiumOctaborateTetrahydrate.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Product/EDTAAcid
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Product\EDTAAcid.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Product/EDTACopper
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Product\EDTACopper.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Product/EDTADiSodium
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Product\EDTADiSodium.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Product/EDTAFerrous
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Product\EDTAFerrous.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Product/EDTAMagnesium
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Product\EDTAMagnesium.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Product/EDTAManganese
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Product\EDTAManganese.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Product/EDTATetraSodium
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Product\EDTATetraSodium.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Product/EDTAZinc
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Product\EDTAZinc.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Product/FerricChloride-Anhy
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Product\FerricChloride-Anhy.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Product/FerricNitrate
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Product\FerricNitrate.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Product/FerrousSulphate-Anhydrous
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Product\FerrousSulphate-Anhydrous.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Product/FerroVanadium
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Product\FerroVanadium.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Product/GuanidineCarbonate
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Product\GuanidineCarbonate.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Product/GuanidineNitrate
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Product\GuanidineNitrate.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Product/HomophthalicAcid
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Product\HomophthalicAcid.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Product/HomophthalicAnhydride
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Product\HomophthalicAnhydride.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Product/images/yogibglogo.png
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Product\images\yogibglogo.png.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Product/Indole
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Product\Indole.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Product/Indole-3-AceticAcid
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Product\Indole-3-AceticAcid.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Product/Indole-3-ButyricAcid
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Product\Indole-3-ButyricAcid.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Product/IodineMonoChloride
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Product\IodineMonoChloride.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Product/IodineTriChloride
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Product\IodineTriChloride.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Product/LeadCarbonate
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Product\LeadCarbonate.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Product/LeadChloride
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Product\LeadChloride.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Product/LeadNitrate
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Product\LeadNitrate.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Product/LeadTetraAcetate
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Product\LeadTetraAcetate.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Product/LithiumCarbonate
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Product\LithiumCarbonate.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Product/MagnesiumCarbonateLight
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Product\MagnesiumCarbonateLight.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Product/MagnesiumHydroxide
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Product\MagnesiumHydroxide.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Product/MagnesiumNitrate
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Product\MagnesiumNitrate.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Product/MagnesiumOxide-Heavy
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Product\MagnesiumOxide-Heavy.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Product/MagnesiumOxide-Tech
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Product\MagnesiumOxide-Tech.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Product/MagnesiumOxideLight-IP
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Product\MagnesiumOxideLight-IP.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Product/MagnesiumOxideLight-USP
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Product\MagnesiumOxideLight-USP.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Product/MagnesiumSulphate-Anhydrous
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Product\MagnesiumSulphate-Anhydrous.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Product/ManganeseAcetate
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Product\ManganeseAcetate.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Product/ManganeseCarbonate
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Product\ManganeseCarbonate.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Product/ManganeseChloride
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Product\ManganeseChloride.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Product/ManganeseSulphate98
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Product\ManganeseSulphate98.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Product/MBTMercaptoBenzoThiazole
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Product\MBTMercaptoBenzoThiazole.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Product/MBTS
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Product\MBTS.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Product/MercuricAcetate
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Product\MercuricAcetate.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Product/MercuricChloride
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Product\MercuricChloride.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Product/MercuricIodide
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Product\MercuricIodide.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Product/MercuricNitrate
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Product\MercuricNitrate.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Product/MercuricOxideRed
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Product\MercuricOxideRed.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Product/MercuricOxideYellow
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Product\MercuricOxideYellow.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Product/MercuricSulphate
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Product\MercuricSulphate.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Product/MercurousNitrate-AR/ACS
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Product\MercurousNitrate-AR\ACS.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Product/MicroCrystallineCelluloseMCC
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Product\MicroCrystallineCelluloseMCC.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Product/MolybdenumDiSulfide
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Product\MolybdenumDiSulfide.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Product/MolybdenumTrioxide
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Product\MolybdenumTrioxide.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Product/MolybdicAcid
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Product\MolybdicAcid.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Product/MonoAmmoniumPhosphate
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Product\MonoAmmoniumPhosphate.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Product/NickelAcetate
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Product\NickelAcetate.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Product/NickelCarbonate
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Product\NickelCarbonate.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Product/NickelChloride
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Product\NickelChloride.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Product/NickelNitrate
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Product\NickelNitrate.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Product/NickelSulphate
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Product\NickelSulphate.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Product/NicotineAlkoloid95
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Product\NicotineAlkoloid95.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Product/NicotineAlkoloid99
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Product\NicotineAlkoloid99.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Product/NicotineBitartarate
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Product\NicotineBitartarate.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Product/NicotineCitrate
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Product\NicotineCitrate.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Product/NicotineEP
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Product\NicotineEP.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Product/NicotineOxalate
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Product\NicotineOxalate.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Product/NicotinePolacrilexUSP20
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Product\NicotinePolacrilexUSP20.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Product/NicotineSulphate-40
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Product\NicotineSulphate-40.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Product/NicotineUSP
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Product\NicotineUSP.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Product/PalladiumChloride
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Product\PalladiumChloride.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Product/PalladiumNitrate
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Product\PalladiumNitrate.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Product/PalladiumOxide
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Product\PalladiumOxide.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Product/PhenylAceticAcid
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Product\PhenylAceticAcid.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Product/PhenylMercuricAcetate
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Product\PhenylMercuricAcetate.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Product/PhenylMercuricNitrate
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Product\PhenylMercuricNitrate.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Product/PhosphorusAcidCrystal
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Product\PhosphorusAcidCrystal.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Product/PhosphoTungsticAcid
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Product\PhosphoTungsticAcid.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Product/PlatinicChloride
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Product\PlatinicChloride.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Product/PlatinumCompdChloroplatinicAcid
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Product\PlatinumCompdChloroplatinicAcid.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Product/PlatinumOxide
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Product\PlatinumOxide.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Product/PotassiumAcetate
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Product\PotassiumAcetate.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Product/PotassiumBiCarbonate
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Product\PotassiumBiCarbonate.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Product/PotassiumBromate
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Product\PotassiumBromate.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Product/PotassiumBromide
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Product\PotassiumBromide.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Product/PotassiumChloride-AR
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Product\PotassiumChloride-AR.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Product/PotassiumChloride-LR
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Product\PotassiumChloride-LR.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Product/PotassiumChloride-Pure
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Product\PotassiumChloride-Pure.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Product/PotassiumIodate
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Product\PotassiumIodate.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Product/PotassiumIodide
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Product\PotassiumIodide.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Product/PotassiumNitrate-Pharma
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Product\PotassiumNitrate-Pharma.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Product/PotassiumNitrate-Tech
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Product\PotassiumNitrate-Tech.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Product/PotassiumNitrite
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Product\PotassiumNitrite.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Product/PotassiumPermanganateCrystal
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Product\PotassiumPermanganateCrystal.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Product/PotassiumPermanganatePowder
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Product\PotassiumPermanganatePowder.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Product/PotassiumSulphate
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Product\PotassiumSulphate.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Product/PotassiumSulphate-AR
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Product\PotassiumSulphate-AR.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Product/PotassiumSulphate-CP
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Product\PotassiumSulphate-CP.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Product/PotassiumSulphate-LR
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Product\PotassiumSulphate-LR.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Product/Pyridine2°
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Product\Pyridine2°.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Product/SilverChloride
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Product\SilverChloride.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Product/SilverNitrate
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Product\SilverNitrate.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Product/SilverOxide
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Product\SilverOxide.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Product/SodiumBiSelenite
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Product\SodiumBiSelenite.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Product/SodiumBromate
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Product\SodiumBromate.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Product/SodiumBromide
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Product\SodiumBromide.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Product/SodiumCitrate
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Product\SodiumCitrate.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Product/SodiumCyanide
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Product\SodiumCyanide.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Product/SodiumIodide
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Product\SodiumIodide.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Product/SodiumMolybdate
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Product\SodiumMolybdate.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Product/SodiumSelenite
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Product\SodiumSelenite.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Product/SodiumThioSulphate
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Product\SodiumThioSulphate.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Product/SodiumThioSulphate-Anhydrous
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Product\SodiumThioSulphate-Anhydrous.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Product/SodiumThioSulphate-Penta
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Product\SodiumThioSulphate-Penta.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Product/SodiumTungstate-ACS
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Product\SodiumTungstate-ACS.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Product/SulphurPowder
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Product\SulphurPowder.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Product/TungsticAcid
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Product\TungsticAcid.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Product/UreaPhosphate
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Product\UreaPhosphate.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Product/UreaTechGrade
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Product\UreaTechGrade.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Product/VanadiumPentoxide-99
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Product\VanadiumPentoxide-99.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Product/VanadiumPentoxide995
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Product\VanadiumPentoxide995.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Product/VitamineE-50
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Product\VitamineE-50.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Product/ZincCarbonate
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Product\ZincCarbonate.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Product/ZincChlorideAnhydrous-99
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Product\ZincChlorideAnhydrous-99.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Product/ZincChlorideHydrous
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Product\ZincChlorideHydrous.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Product/ZincCyanide
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Product\ZincCyanide.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Product/ZincDust
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Product\ZincDust.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Product/ZincOxide
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Product\ZincOxide.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Product/ZincSulphateHeptahydrateBP
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Product\ZincSulphateHeptahydrateBP.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Product/ZincSulphateHeptahydrateIP
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Product\ZincSulphateHeptahydrateIP.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Product/ZincSulphateHeptaTech
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Product\ZincSulphateHeptaTech.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Product/ZincSulphateMonohydrate33
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Product\ZincSulphateMonohydrate33.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Product/ZincSulphateMonohydrateUSP
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Product\ZincSulphateMonohydrateUSP.html
+Content Type: text/html
+
+Uri: https://ydci.asia/Products
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Products.html
+Content Type: text/html
+
+Uri: https://ydci.asia/QualityPolicy
+File Name: D:\barodaweb\ydci.asia\ydci.asia\QualityPolicy.html
+Content Type: text/html
+
+Uri: https://ydci.asia/ScriptResource.axd?d=Ut3cpHxmgc4AszukCiP1ZjVx0e6TMGuPM09pHtXzKGjmbVpRikBuLRXiwLyaon4PUA4gDTx-gJM3wJQyStMxfpIriFRrJnZLNkAVRUXIR5bLVK3VCM4w6VR6dIw_7i-7aBvTROrNLTSvrFK_iq0NbGCfJpStd1RQ5E0JaDHPB7EWxqd20&t=5c0e0825
+File Name: D:\barodaweb\ydci.asia\ydci.asia\ScriptResource.axd
+Content Type: application/x-javascript
+
+Uri: https://ydci.asia/Slider/jquery-1.4.3.min.js
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Slider\jquery-1.4.3.min.js
+Content Type: application/javascript
+
+Uri: https://ydci.asia/Slider/jquery.nivo.slider.pack.js
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Slider\jquery.nivo.slider.pack.js
+Content Type: application/javascript
+
+Uri: https://ydci.asia/Slider/nivo-slider.css
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Slider\nivo-slider.css
+Content Type: text/css
+
+Uri: https://ydci.asia/stickytooltip.css
+File Name: D:\barodaweb\ydci.asia\ydci.asia\stickytooltip.css
+Content Type: text/css
+
+Uri: https://ydci.asia/stickytooltip.js
+File Name: D:\barodaweb\ydci.asia\ydci.asia\stickytooltip.js
+Content Type: application/javascript
+
+Uri: https://ydci.asia/style.css
+File Name: D:\barodaweb\ydci.asia\ydci.asia\style.css
+Content Type: text/css
+
+Uri: https://ydci.asia/tab/jquery-ui-personalized-1.5.2.packed.js
+File Name: D:\barodaweb\ydci.asia\ydci.asia\tab\jquery-ui-personalized-1.5.2.packed.js
+Content Type: application/javascript
+
+Uri: https://ydci.asia/tab/sprinkle.js
+File Name: D:\barodaweb\ydci.asia\ydci.asia\tab\sprinkle.js
+Content Type: application/javascript
+
+Uri: https://ydci.asia/tab/star.png
+File Name: D:\barodaweb\ydci.asia\ydci.asia\tab\star.png
+Content Type: image/png
+
+Uri: https://ydci.asia/tab/tabstyle.css
+File Name: D:\barodaweb\ydci.asia\ydci.asia\tab\tabstyle.css
+Content Type: text/css
+
+Uri: https://ydci.asia/Tooltip/stickytooltip.css
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Tooltip\stickytooltip.css
+Content Type: text/css
+
+Uri: https://ydci.asia/Tooltip/stickytooltip.js
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Tooltip\stickytooltip.js
+Content Type: application/javascript
+
+Uri: https://ydci.asia/Upload/Certificate/A ISO CERTIFICATE 2022 (1)_page-0001.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Upload\Certificate\A ISO CERTIFICATE 2022 (1)_page-0001.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/Upload/Certificate/AGMPCERTIFICATE2022_page-0001.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Upload\Certificate\AGMPCERTIFICATE2022_page-0001.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/Upload/Certificate/CRISIL SME GRADING CERTIFICATE 2022_page-0001.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Upload\Certificate\CRISIL SME GRADING CERTIFICATE 2022_page-0001.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/Upload/Product/CanvasImage/2-mercapto-benzo-thiazole-mbt-250x250.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Upload\Product\CanvasImage\2-mercapto-benzo-thiazole-mbt-250x250.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/Upload/Product/CanvasImage/2-mercapto-benzo-thiazole-sulphate-mbts-250x250.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Upload\Product\CanvasImage\2-mercapto-benzo-thiazole-sulphate-mbts-250x250.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/Upload/Product/CanvasImage/5SULFOSALICYLICACID.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Upload\Product\CanvasImage\5SULFOSALICYLICACID.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/Upload/Product/CanvasImage/ammonium-acetate.png
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Upload\Product\CanvasImage\ammonium-acetate.png
+Content Type: image/png
+
+Uri: https://ydci.asia/Upload/Product/CanvasImage/ammonium-bromide-250x250.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Upload\Product\CanvasImage\ammonium-bromide-250x250.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/Upload/Product/CanvasImage/AMMONIUM-CHLORIDE-AR.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Upload\Product\CanvasImage\AMMONIUM-CHLORIDE-AR.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/Upload/Product/CanvasImage/AMMONIUM-CHLORIDE-LR.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Upload\Product\CanvasImage\AMMONIUM-CHLORIDE-LR.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/Upload/Product/CanvasImage/AMMONIUM-CHLORIDE-TECH.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Upload\Product\CanvasImage\AMMONIUM-CHLORIDE-TECH.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/Upload/Product/CanvasImage/ammonium-meta-vanadate-250x250.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Upload\Product\CanvasImage\ammonium-meta-vanadate-250x250.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/Upload/Product/CanvasImage/ammonium-molybdate-250x250.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Upload\Product\CanvasImage\ammonium-molybdate-250x250.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/Upload/Product/CanvasImage/ammonium-para-tungstate-250x250.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Upload\Product\CanvasImage\ammonium-para-tungstate-250x250.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/Upload/Product/CanvasImage/AMMONIUM-PHOSPHATE-DI-BASIC.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Upload\Product\CanvasImage\AMMONIUM-PHOSPHATE-DI-BASIC.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/Upload/Product/CanvasImage/ammonium-phosphate-mono-basic-250x250.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Upload\Product\CanvasImage\ammonium-phosphate-mono-basic-250x250.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/Upload/Product/CanvasImage/AMMONIUM_ACETATE.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Upload\Product\CanvasImage\AMMONIUM_ACETATE.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/Upload/Product/CanvasImage/ANTI-CAKING-AGENT.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Upload\Product\CanvasImage\ANTI-CAKING-AGENT.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/Upload/Product/CanvasImage/ASPARTAME-SWEETENER.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Upload\Product\CanvasImage\ASPARTAME-SWEETENER.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/Upload/Product/CanvasImage/barium-hydroxide-octahydrate.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Upload\Product\CanvasImage\barium-hydroxide-octahydrate.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/Upload/Product/CanvasImage/barium-peroxide-250x250.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Upload\Product\CanvasImage\barium-peroxide-250x250.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/Upload/Product/CanvasImage/BISMUTH-OXIDE.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Upload\Product\CanvasImage\BISMUTH-OXIDE.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/Upload/Product/CanvasImage/bronopol.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Upload\Product\CanvasImage\bronopol.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/Upload/Product/CanvasImage/calcium-d-pantothonate-cdp-250x250.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Upload\Product\CanvasImage\calcium-d-pantothonate-cdp-250x250.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/Upload/Product/CanvasImage/calcium-nitrate-250x250.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Upload\Product\CanvasImage\calcium-nitrate-250x250.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/Upload/Product/CanvasImage/CHROMIUM-ACETATE.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Upload\Product\CanvasImage\CHROMIUM-ACETATE.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/Upload/Product/CanvasImage/chromium-chloride-250x250.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Upload\Product\CanvasImage\chromium-chloride-250x250.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/Upload/Product/CanvasImage/CHROMIUM-NITRATE.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Upload\Product\CanvasImage\CHROMIUM-NITRATE.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/Upload/Product/CanvasImage/cobalt-acetate-250x250.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Upload\Product\CanvasImage\cobalt-acetate-250x250.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/Upload/Product/CanvasImage/cobalt-carbonate-250x250.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Upload\Product\CanvasImage\cobalt-carbonate-250x250.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/Upload/Product/CanvasImage/cobalt-chloride-250x250.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Upload\Product\CanvasImage\cobalt-chloride-250x250.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/Upload/Product/CanvasImage/cobalt-nitrate-250x250.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Upload\Product\CanvasImage\cobalt-nitrate-250x250.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/Upload/Product/CanvasImage/cobalt-oxide-250x250.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Upload\Product\CanvasImage\cobalt-oxide-250x250.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/Upload/Product/CanvasImage/cobalt-sulphate-250x250.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Upload\Product\CanvasImage\cobalt-sulphate-250x250.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/Upload/Product/CanvasImage/copper-acetate-250x250.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Upload\Product\CanvasImage\copper-acetate-250x250.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/Upload/Product/CanvasImage/copper-bromide-250x250.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Upload\Product\CanvasImage\copper-bromide-250x250.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/Upload/Product/CanvasImage/COPPER-CARBONATE---PHARMA.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Upload\Product\CanvasImage\COPPER-CARBONATE---PHARMA.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/Upload/Product/CanvasImage/copper-carbonate-tech-250x250.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Upload\Product\CanvasImage\copper-carbonate-tech-250x250.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/Upload/Product/CanvasImage/copper-ii-chlorides-dihydrate-250x250.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Upload\Product\CanvasImage\copper-ii-chlorides-dihydrate-250x250.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/Upload/Product/CanvasImage/copper-nitrate-250x250.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Upload\Product\CanvasImage\copper-nitrate-250x250.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/Upload/Product/CanvasImage/copper-oxy-chloride-250x250.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Upload\Product\CanvasImage\copper-oxy-chloride-250x250.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/Upload/Product/CanvasImage/copper-sulphate-250x250.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Upload\Product\CanvasImage\copper-sulphate-250x250.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/Upload/Product/CanvasImage/Copy_of_CARNAUBA_WAX.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Upload\Product\CanvasImage\Copy_of_CARNAUBA_WAX.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/Upload/Product/CanvasImage/cupric-chloride-anhydrous-250x250.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Upload\Product\CanvasImage\cupric-chloride-anhydrous-250x250.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/Upload/Product/CanvasImage/cupric-oxide-250x250.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Upload\Product\CanvasImage\cupric-oxide-250x250.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/Upload/Product/CanvasImage/cuprous-chloride-250x250.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Upload\Product\CanvasImage\cuprous-chloride-250x250.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/Upload/Product/CanvasImage/cuprous-cyanide-250x250.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Upload\Product\CanvasImage\cuprous-cyanide-250x250.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/Upload/Product/CanvasImage/di-ammonium-phosphate-250x250.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Upload\Product\CanvasImage\di-ammonium-phosphate-250x250.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/Upload/Product/CanvasImage/edta-acid-250x250.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Upload\Product\CanvasImage\edta-acid-250x250.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/Upload/Product/CanvasImage/edta-copper-250x250.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Upload\Product\CanvasImage\edta-copper-250x250.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/Upload/Product/CanvasImage/edta-disodium-250x250.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Upload\Product\CanvasImage\edta-disodium-250x250.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/Upload/Product/CanvasImage/edta-ferrous-250x250.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Upload\Product\CanvasImage\edta-ferrous-250x250.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/Upload/Product/CanvasImage/edta-magnesium-806283-500x500-250x250.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Upload\Product\CanvasImage\edta-magnesium-806283-500x500-250x250.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/Upload/Product/CanvasImage/edta-manganese-250x250.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Upload\Product\CanvasImage\edta-manganese-250x250.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/Upload/Product/CanvasImage/EDTA-TETRA-SODIUM.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Upload\Product\CanvasImage\EDTA-TETRA-SODIUM.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/Upload/Product/CanvasImage/edta-zinc-250x250.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Upload\Product\CanvasImage\edta-zinc-250x250.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/Upload/Product/CanvasImage/ferric-chloride-anhydrous-250x250.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Upload\Product\CanvasImage\ferric-chloride-anhydrous-250x250.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/Upload/Product/CanvasImage/ferric-nitrate-250x250.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Upload\Product\CanvasImage\ferric-nitrate-250x250.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/Upload/Product/CanvasImage/ferro-vanadium-250x250.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Upload\Product\CanvasImage\ferro-vanadium-250x250.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/Upload/Product/CanvasImage/ferrous-sulphate-anhydrous-250x250.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Upload\Product\CanvasImage\ferrous-sulphate-anhydrous-250x250.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/Upload/Product/CanvasImage/GUANIDINECARBONATE.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Upload\Product\CanvasImage\GUANIDINECARBONATE.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/Upload/Product/CanvasImage/homophthalic-acid-250x250.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Upload\Product\CanvasImage\homophthalic-acid-250x250.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/Upload/Product/CanvasImage/homophthalic-anhydride-250x250.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Upload\Product\CanvasImage\homophthalic-anhydride-250x250.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/Upload/Product/CanvasImage/image.png
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Upload\Product\CanvasImage\image.png
+Content Type: image/png
+
+Uri: https://ydci.asia/Upload/Product/CanvasImage/img-11.png
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Upload\Product\CanvasImage\img-11.png
+Content Type: image/png
+
+Uri: https://ydci.asia/Upload/Product/CanvasImage/img-2.png
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Upload\Product\CanvasImage\img-2.png
+Content Type: image/png
+
+Uri: https://ydci.asia/Upload/Product/CanvasImage/img-3.png
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Upload\Product\CanvasImage\img-3.png
+Content Type: image/png
+
+Uri: https://ydci.asia/Upload/Product/CanvasImage/img-4.png
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Upload\Product\CanvasImage\img-4.png
+Content Type: image/png
+
+Uri: https://ydci.asia/Upload/Product/CanvasImage/img-5.png
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Upload\Product\CanvasImage\img-5.png
+Content Type: image/png
+
+Uri: https://ydci.asia/Upload/Product/CanvasImage/img-6.png
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Upload\Product\CanvasImage\img-6.png
+Content Type: image/png
+
+Uri: https://ydci.asia/Upload/Product/CanvasImage/img-7.png
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Upload\Product\CanvasImage\img-7.png
+Content Type: image/png
+
+Uri: https://ydci.asia/Upload/Product/CanvasImage/img-8.png
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Upload\Product\CanvasImage\img-8.png
+Content Type: image/png
+
+Uri: https://ydci.asia/Upload/Product/CanvasImage/img-9.png
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Upload\Product\CanvasImage\img-9.png
+Content Type: image/png
+
+Uri: https://ydci.asia/Upload/Product/CanvasImage/indole-3-acetic-acid-250x250.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Upload\Product\CanvasImage\indole-3-acetic-acid-250x250.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/Upload/Product/CanvasImage/indole-3-butric-acid-250x250.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Upload\Product\CanvasImage\indole-3-butric-acid-250x250.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/Upload/Product/CanvasImage/Indole.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Upload\Product\CanvasImage\Indole.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/Upload/Product/CanvasImage/iodine-monochloride-250x250.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Upload\Product\CanvasImage\iodine-monochloride-250x250.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/Upload/Product/CanvasImage/iodine-trichloride-250x250.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Upload\Product\CanvasImage\iodine-trichloride-250x250.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/Upload/Product/CanvasImage/lead-carbonate.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Upload\Product\CanvasImage\lead-carbonate.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/Upload/Product/CanvasImage/LEAD-NITRATE.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Upload\Product\CanvasImage\LEAD-NITRATE.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/Upload/Product/CanvasImage/LEAD-TETRA-ACETATE.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Upload\Product\CanvasImage\LEAD-TETRA-ACETATE.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/Upload/Product/CanvasImage/LeadChloride.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Upload\Product\CanvasImage\LeadChloride.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/Upload/Product/CanvasImage/magnesium-carbonate-light-250x250.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Upload\Product\CanvasImage\magnesium-carbonate-light-250x250.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/Upload/Product/CanvasImage/magnesium-oxide-heavy-250x250.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Upload\Product\CanvasImage\magnesium-oxide-heavy-250x250.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/Upload/Product/CanvasImage/magnesium-oxide-light-heavy-ip-bp-usp_10748300_250x250-250x250.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Upload\Product\CanvasImage\magnesium-oxide-light-heavy-ip-bp-usp_10748300_250x250-250x250.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/Upload/Product/CanvasImage/magnesium-oxide-light-usp-250x250.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Upload\Product\CanvasImage\magnesium-oxide-light-usp-250x250.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/Upload/Product/CanvasImage/MAGNESIUM-OXIDE-TECH.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Upload\Product\CanvasImage\MAGNESIUM-OXIDE-TECH.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/Upload/Product/CanvasImage/MAGNESIUM-SULPHATE-ANHYDROUS.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Upload\Product\CanvasImage\MAGNESIUM-SULPHATE-ANHYDROUS.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/Upload/Product/CanvasImage/MagnesiumHydroxide.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Upload\Product\CanvasImage\MagnesiumHydroxide.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/Upload/Product/CanvasImage/magnesium_nitrate-500x500-250x250.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Upload\Product\CanvasImage\magnesium_nitrate-500x500-250x250.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/Upload/Product/CanvasImage/manganese-carbonate-250x250.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Upload\Product\CanvasImage\manganese-carbonate-250x250.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/Upload/Product/CanvasImage/manganese-chloride-250x250.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Upload\Product\CanvasImage\manganese-chloride-250x250.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/Upload/Product/CanvasImage/manganese-sulphate-98-percent-250x250.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Upload\Product\CanvasImage\manganese-sulphate-98-percent-250x250.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/Upload/Product/CanvasImage/mercuric-chloride-250x250.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Upload\Product\CanvasImage\mercuric-chloride-250x250.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/Upload/Product/CanvasImage/mercuric-iodide-250x250.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Upload\Product\CanvasImage\mercuric-iodide-250x250.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/Upload/Product/CanvasImage/mercuric-nitrate-250x250.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Upload\Product\CanvasImage\mercuric-nitrate-250x250.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/Upload/Product/CanvasImage/mercuric-oxide-red-250x250.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Upload\Product\CanvasImage\mercuric-oxide-red-250x250.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/Upload/Product/CanvasImage/mercuric-oxide-yellow-250x250.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Upload\Product\CanvasImage\mercuric-oxide-yellow-250x250.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/Upload/Product/CanvasImage/mercuric-sulphate.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Upload\Product\CanvasImage\mercuric-sulphate.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/Upload/Product/CanvasImage/micro-crystalline-cellulose-mcc-250x250.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Upload\Product\CanvasImage\micro-crystalline-cellulose-mcc-250x250.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/Upload/Product/CanvasImage/molybdenum-di-sulfide-250x250.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Upload\Product\CanvasImage\molybdenum-di-sulfide-250x250.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/Upload/Product/CanvasImage/MOLYBDENUMTRIOXIDE160.png
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Upload\Product\CanvasImage\MOLYBDENUMTRIOXIDE160.png
+Content Type: image/png
+
+Uri: https://ydci.asia/Upload/Product/CanvasImage/molybdic-acid-250x250.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Upload\Product\CanvasImage\molybdic-acid-250x250.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/Upload/Product/CanvasImage/mono-ammonium-phosphate-m-a-p-250x250.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Upload\Product\CanvasImage\mono-ammonium-phosphate-m-a-p-250x250.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/Upload/Product/CanvasImage/nickel-acetate-250x250.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Upload\Product\CanvasImage\nickel-acetate-250x250.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/Upload/Product/CanvasImage/nickel-carbonate-250x250.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Upload\Product\CanvasImage\nickel-carbonate-250x250.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/Upload/Product/CanvasImage/nickel-chloride-250x250.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Upload\Product\CanvasImage\nickel-chloride-250x250.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/Upload/Product/CanvasImage/nickel-nitrate-250x250.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Upload\Product\CanvasImage\nickel-nitrate-250x250.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/Upload/Product/CanvasImage/nickelsulphate.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Upload\Product\CanvasImage\nickelsulphate.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/Upload/Product/CanvasImage/nicotin-alkaloid-95-250x250.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Upload\Product\CanvasImage\nicotin-alkaloid-95-250x250.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/Upload/Product/CanvasImage/nicotine-alkaloid-99-250x250.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Upload\Product\CanvasImage\nicotine-alkaloid-99-250x250.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/Upload/Product/CanvasImage/nicotine-citrate-250x250.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Upload\Product\CanvasImage\nicotine-citrate-250x250.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/Upload/Product/CanvasImage/nicotine-ep-250x250.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Upload\Product\CanvasImage\nicotine-ep-250x250.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/Upload/Product/CanvasImage/NICOTINE-POLACRILEX-USP-20.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Upload\Product\CanvasImage\NICOTINE-POLACRILEX-USP-20.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/Upload/Product/CanvasImage/nicotine-sulphate-250x250.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Upload\Product\CanvasImage\nicotine-sulphate-250x250.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/Upload/Product/CanvasImage/NICOTINE-USP.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Upload\Product\CanvasImage\NICOTINE-USP.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/Upload/Product/CanvasImage/p1.png
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Upload\Product\CanvasImage\p1.png
+Content Type: image/png
+
+Uri: https://ydci.asia/Upload/Product/CanvasImage/p2.png
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Upload\Product\CanvasImage\p2.png
+Content Type: image/png
+
+Uri: https://ydci.asia/Upload/Product/CanvasImage/p3.png
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Upload\Product\CanvasImage\p3.png
+Content Type: image/png
+
+Uri: https://ydci.asia/Upload/Product/CanvasImage/p4.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Upload\Product\CanvasImage\p4.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/Upload/Product/CanvasImage/palladium-chloride-250x250.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Upload\Product\CanvasImage\palladium-chloride-250x250.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/Upload/Product/CanvasImage/palladium-nitrate-250x250.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Upload\Product\CanvasImage\palladium-nitrate-250x250.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/Upload/Product/CanvasImage/palladium-oxide-250x250.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Upload\Product\CanvasImage\palladium-oxide-250x250.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/Upload/Product/CanvasImage/phenyl-acetic-acid-250x250.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Upload\Product\CanvasImage\phenyl-acetic-acid-250x250.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/Upload/Product/CanvasImage/phospho-tungestic-acid-250x250.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Upload\Product\CanvasImage\phospho-tungestic-acid-250x250.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/Upload/Product/CanvasImage/phosphorous-acid-crystal.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Upload\Product\CanvasImage\phosphorous-acid-crystal.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/Upload/Product/CanvasImage/platinic-chloride-hydrogen-hexa-chloro-platinate-250x250.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Upload\Product\CanvasImage\platinic-chloride-hydrogen-hexa-chloro-platinate-250x250.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/Upload/Product/CanvasImage/platinum-compound-40-percent-chloroplatinic-acid-250x250.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Upload\Product\CanvasImage\platinum-compound-40-percent-chloroplatinic-acid-250x250.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/Upload/Product/CanvasImage/platinum-oxide-250x250.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Upload\Product\CanvasImage\platinum-oxide-250x250.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/Upload/Product/CanvasImage/POTASSIUM-ACETATE.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Upload\Product\CanvasImage\POTASSIUM-ACETATE.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/Upload/Product/CanvasImage/potassium-bi-carbonate-250x250.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Upload\Product\CanvasImage\potassium-bi-carbonate-250x250.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/Upload/Product/CanvasImage/potassium-bromate-250x250.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Upload\Product\CanvasImage\potassium-bromate-250x250.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/Upload/Product/CanvasImage/POTASSIUM-BROMATE.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Upload\Product\CanvasImage\POTASSIUM-BROMATE.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/Upload/Product/CanvasImage/potassium-chloride-ar-250x250.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Upload\Product\CanvasImage\potassium-chloride-ar-250x250.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/Upload/Product/CanvasImage/potassium-chloride-lr-250x250.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Upload\Product\CanvasImage\potassium-chloride-lr-250x250.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/Upload/Product/CanvasImage/POTASSIUM-CHLORIDE.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Upload\Product\CanvasImage\POTASSIUM-CHLORIDE.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/Upload/Product/CanvasImage/potassium-iodate-250x250.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Upload\Product\CanvasImage\potassium-iodate-250x250.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/Upload/Product/CanvasImage/potassium-iodide-250x250.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Upload\Product\CanvasImage\potassium-iodide-250x250.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/Upload/Product/CanvasImage/POTASSIUM-NITRATE-PHARMA.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Upload\Product\CanvasImage\POTASSIUM-NITRATE-PHARMA.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/Upload/Product/CanvasImage/potassium-nitrate-tech-250x250.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Upload\Product\CanvasImage\potassium-nitrate-tech-250x250.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/Upload/Product/CanvasImage/potassium-nitrite-250x250.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Upload\Product\CanvasImage\potassium-nitrite-250x250.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/Upload/Product/CanvasImage/POTASSIUM-SULPHATE-AR.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Upload\Product\CanvasImage\POTASSIUM-SULPHATE-AR.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/Upload/Product/CanvasImage/POTASSIUM-SULPHATE-CP.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Upload\Product\CanvasImage\POTASSIUM-SULPHATE-CP.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/Upload/Product/CanvasImage/POTASSIUM-SULPHATE-LR.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Upload\Product\CanvasImage\POTASSIUM-SULPHATE-LR.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/Upload/Product/CanvasImage/potassium-sulphate.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Upload\Product\CanvasImage\potassium-sulphate.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/Upload/Product/CanvasImage/silver-chloride-250x250.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Upload\Product\CanvasImage\silver-chloride-250x250.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/Upload/Product/CanvasImage/silver-nitrate-250x250.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Upload\Product\CanvasImage\silver-nitrate-250x250.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/Upload/Product/CanvasImage/silver-oxide-250x250.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Upload\Product\CanvasImage\silver-oxide-250x250.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/Upload/Product/CanvasImage/SODIUM TUNGSTATE1.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Upload\Product\CanvasImage\SODIUM TUNGSTATE1.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/Upload/Product/CanvasImage/sodium-bi-selenite-250x250.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Upload\Product\CanvasImage\sodium-bi-selenite-250x250.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/Upload/Product/CanvasImage/sodium-bromate-250x250.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Upload\Product\CanvasImage\sodium-bromate-250x250.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/Upload/Product/CanvasImage/SODIUM-BROMIDE.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Upload\Product\CanvasImage\SODIUM-BROMIDE.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/Upload/Product/CanvasImage/sodium-citrate-250x250.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Upload\Product\CanvasImage\sodium-citrate-250x250.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/Upload/Product/CanvasImage/sodium-iodide-250x250.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Upload\Product\CanvasImage\sodium-iodide-250x250.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/Upload/Product/CanvasImage/sodium-molybdate-250x250.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Upload\Product\CanvasImage\sodium-molybdate-250x250.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/Upload/Product/CanvasImage/sodium-selenite-250x250.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Upload\Product\CanvasImage\sodium-selenite-250x250.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/Upload/Product/CanvasImage/sodium-thio-sulphate-250x250.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Upload\Product\CanvasImage\sodium-thio-sulphate-250x250.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/Upload/Product/CanvasImage/sodium-thio-sulphate-anhy-250x250.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Upload\Product\CanvasImage\sodium-thio-sulphate-anhy-250x250.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/Upload/Product/CanvasImage/sodium-thio-sulphate-pentahyrate-250x250.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Upload\Product\CanvasImage\sodium-thio-sulphate-pentahyrate-250x250.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/Upload/Product/CanvasImage/sulphur-powder.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Upload\Product\CanvasImage\sulphur-powder.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/Upload/Product/CanvasImage/tungstic-acid-250x250.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Upload\Product\CanvasImage\tungstic-acid-250x250.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/Upload/Product/CanvasImage/ureaphosphate250X250.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Upload\Product\CanvasImage\ureaphosphate250X250.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/Upload/Product/CanvasImage/ureatechgrade180X180.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Upload\Product\CanvasImage\ureatechgrade180X180.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/Upload/Product/CanvasImage/vanadium-pentoxide-250x250.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Upload\Product\CanvasImage\vanadium-pentoxide-250x250.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/Upload/Product/CanvasImage/vitamin-e-50-250x250.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Upload\Product\CanvasImage\vitamin-e-50-250x250.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/Upload/Product/CanvasImage/ZINC SULPHATE MONO.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Upload\Product\CanvasImage\ZINC SULPHATE MONO.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/Upload/Product/CanvasImage/zinc-carbonate-250x250.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Upload\Product\CanvasImage\zinc-carbonate-250x250.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/Upload/Product/CanvasImage/ZINC-CHLORIDE-99.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Upload\Product\CanvasImage\ZINC-CHLORIDE-99.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/Upload/Product/CanvasImage/zinc-chloride-hydrous.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Upload\Product\CanvasImage\zinc-chloride-hydrous.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/Upload/Product/CanvasImage/zinc-cyanide-250x250.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Upload\Product\CanvasImage\zinc-cyanide-250x250.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/Upload/Product/CanvasImage/ZINC-DUST.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Upload\Product\CanvasImage\ZINC-DUST.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/Upload/Product/CanvasImage/ZINC-OXIDE.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Upload\Product\CanvasImage\ZINC-OXIDE.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/Upload/Product/CanvasImage/zinc-sulphate-heptahydrate-bp-250x250.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Upload\Product\CanvasImage\zinc-sulphate-heptahydrate-bp-250x250.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/Upload/Product/CanvasImage/zinc-sulphate-heptahydrate-ip-250x250.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Upload\Product\CanvasImage\zinc-sulphate-heptahydrate-ip-250x250.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/Upload/Product/CanvasImage/zinc-sulphate-monohydrate-usp-250x250.jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Upload\Product\CanvasImage\zinc-sulphate-monohydrate-usp-250x250.jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/Upload/Product/CanvasImage/ZINC_SULPHATE_HEPTAHYDRATE[1].jpg
+File Name: D:\barodaweb\ydci.asia\ydci.asia\Upload\Product\CanvasImage\ZINC_SULPHATE_HEPTAHYDRATE[1].jpg
+Content Type: image/jpeg
+
+Uri: https://ydci.asia/whatsapp.png
+File Name: D:\barodaweb\ydci.asia\ydci.asia\whatsapp.png
+Content Type: image/png
+
